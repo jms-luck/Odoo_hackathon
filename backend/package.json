@@ -1,0 +1,20 @@
+{
+  "name": "traveloop-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test:connections": "node src/scripts/verify-connections.js"
+  },
+  "dependencies": {
+    "@azure/openai": "^2.0.0",
+    "@azure/storage-blob": "^12.27.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^8.5.1",
+    "mssql": "^11.0.1"
+  }
+}

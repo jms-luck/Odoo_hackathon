@@ -1,0 +1,874 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.4;
+  color: #122033;
+  background:
+    radial-gradient(circle at top left, rgba(14, 116, 144, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(234, 88, 12, 0.12), transparent 24%),
+    linear-gradient(135deg, #eef6ff, #fff7ed 50%, #f8fafc);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 2rem auto;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 22px;
+  padding: 2rem;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.header,
+.header-actions,
+.trip-detail-hero,
+.section-heading,
+.section-heading.compact,
+.city-card-top,
+.activity-card-header,
+.activity-add-row,
+.budget-legend-row,
+.daily-budget-row,
+.note-card-header,
+.note-actions,
+.notes-form-grid,
+.itinerary-city-header,
+.itinerary-day-top,
+.timeline-block,
+.calendar-day-header,
+.calendar-block,
+.selected-city-chip {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.header,
+.trip-detail-hero,
+.section-heading,
+.section-heading.compact,
+.city-card-top,
+.activity-card-header,
+.daily-budget-row,
+.note-card-header,
+.itinerary-city-header,
+.itinerary-day-top,
+.calendar-day-header,
+.selected-city-chip {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.header {
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.header h1,
+.trip-creator h3,
+.section-heading h3,
+.itinerary-city-header h4,
+.itinerary-day-top h5,
+.calendar-day-header h4 {
+  margin: 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.section-copy,
+.trip-card p,
+.city-card p,
+.note-timestamp,
+.notes-empty p,
+.timeline-copy p,
+.calendar-headline,
+.selected-city-chip span,
+.daily-budget-copy span {
+  color: #64748b;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #0f766e;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.logout-btn,
+.secondary-btn,
+.danger-btn,
+.trip-detail-hero button,
+.auth-form button,
+.trip-creator button,
+.trip-card button,
+.back-btn,
+.city-card-top button,
+.activity-add-row button,
+.view-toggle button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.72rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.auth-form button,
+.trip-creator button,
+.trip-card button,
+.trip-detail-hero button,
+.city-card-top button,
+.activity-add-row button,
+.view-toggle .toggle-active {
+  background: #0f766e;
+  color: white;
+}
+
+.secondary-btn {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.danger-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.logout-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.back-btn {
+  background: #64748b;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.auth-form {
+  max-width: 420px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: white;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.auth-form input,
+.trip-creator input,
+.trip-creator select,
+.notes-form-grid select,
+.notes-form-grid input,
+.notes-editor textarea,
+.activity-filters select,
+.activity-add-row select,
+.activity-add-row input,
+.city-search-controls input,
+.city-search-controls select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 0.78rem 0.9rem;
+  background: white;
+}
+
+.trip-creator,
+.content-panel,
+.notes-editor,
+
+.feature-hub {
+  margin-bottom: 2rem;
+}
+
+.feature-hub-heading {
+  margin-bottom: 1rem;
+}
+
+.feature-status-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid #dbe4f0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.08), rgba(37, 99, 235, 0.05));
+  margin-bottom: 1rem;
+}
+
+.feature-status-card h3 {
+  margin: 0.15rem 0 0.35rem;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 118px;
+  border-radius: 999px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.status-online {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-offline {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: white;
+}
+
+.feature-card h3 {
+  margin: 0.2rem 0 0.5rem;
+  color: #0f766e;
+}
+
+.route-chip-list,
+.ui-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.route-chip,
+.ui-chip {
+  display: inline-flex;
+  padding: 0.35rem 0.55rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.notes-panel {
+  background: rgba(248, 250, 252, 0.88);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 1.25rem;
+}
+
+.trip-creator {
+  margin-bottom: 2rem;
+}
+
+.trip-creator input,
+.trip-creator select {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.trips-grid,
+.planner-grid,
+.city-results,
+.activity-results,
+.selected-activity-list,
+.notes-list,
+.itinerary-groups,
+.itinerary-days-list,
+.timeline-blocks,
+.calendar-grid,
+.calendar-block-list,
+.daily-budget-list,
+.selected-city-list,
+.budget-summary-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.trips-grid {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.trip-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 1.4rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.95));
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.trip-card h3 {
+  margin: 0 0 0.5rem;
+  color: #0f766e;
+}
+
+.trip-detail {
+  animation: fadeIn 0.28s ease-in;
+}
+
+.trip-detail-hero {
+  margin-bottom: 1.25rem;
+  padding: 1.3rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(37, 99, 235, 0.08));
+}
+
+.trip-detail-hero h2 {
+  margin: 0 0 0.45rem;
+  font-size: 2rem;
+}
+
+.trip-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.trip-meta p {
+  margin: 0;
+  padding: 0.95rem 1rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.planner-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 1.5rem;
+}
+
+.planner-grid.secondary {
+  grid-template-columns: 1.2fr 0.8fr;
+}
+
+.city-search-controls,
+.activity-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.city-results,
+.activity-results {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.city-card,
+.activity-card,
+.itinerary-city-group,
+.itinerary-day-card,
+.calendar-day-card,
+.note-card,
+.budget-pie-card,
+.daily-budget-card,
+.budget-summary-card,
+.selected-activity-card,
+.selected-city-chip {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+}
+
+.city-card,
+.activity-card {
+  overflow: hidden;
+}
+
+.city-image,
+.activity-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.city-card-body,
+.activity-card-body {
+  padding: 1rem;
+}
+
+.city-card-top h4,
+.activity-card-header h4 {
+  margin: 0 0 0.25rem;
+}
+
+.city-metrics,
+.activity-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.8rem;
+}
+
+.city-metrics span,
+.activity-tags span,
+.selected-activity-meta span,
+.activity-day-tag,
+.day-label,
+.note-badge,
+.view-toggle button {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.city-metrics span,
+.activity-tags span,
+.selected-activity-meta span {
+  padding: 0.32rem 0.55rem;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.selected-cities,
+.selected-activities {
+  border-top: 1px solid #e2e8f0;
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+.selected-city-chip,
+.selected-activity-card {
+  padding: 0.95rem 1rem;
+}
+
+.selected-city-chip strong {
+  display: block;
+}
+
+.selected-activity-card p {
+  margin: 0.4rem 0 0;
+}
+
+.selected-activity-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  align-items: flex-end;
+  min-width: 120px;
+}
+
+.activity-type-pill,
+.note-badge {
+  display: inline-block;
+  padding: 0.25rem 0.55rem;
+  text-transform: uppercase;
+}
+
+.activity-type-sightseeing,
+.note-badge-trip {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.activity-type-food {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.activity-type-adventure,
+.note-badge-day {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.activity-type-culture {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.activity-type-nature {
+  background: #ecfccb;
+  color: #4d7c0f;
+}
+
+.activity-type-shopping {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.activity-type-relaxation {
+  background: #cffafe;
+  color: #0f766e;
+}
+
+.activity-type-entertainment,
+.note-badge-stop {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.activity-price {
+  font-weight: 800;
+  color: #0f766e;
+}
+
+.activity-add-row {
+  align-items: center;
+  margin-top: 0.85rem;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.view-toggle button {
+  background: #e2e8f0;
+  color: #334155;
+  padding: 0.55rem 0.9rem;
+}
+
+.itinerary-panel {
+  min-height: 100%;
+}
+
+.itinerary-city-group,
+.itinerary-day-card,
+.calendar-day-card {
+  padding: 1rem;
+}
+
+.itinerary-city-header p,
+.calendar-headline {
+  margin: 0.35rem 0 0;
+}
+
+.itinerary-city-header span {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.day-label {
+  display: inline-block;
+  padding: 0.28rem 0.55rem;
+  background: #e0f2fe;
+  color: #0369a1;
+  margin: 0 0 0.45rem;
+}
+
+.timeline-block {
+  align-items: flex-start;
+  padding: 0.85rem 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.timeline-time {
+  min-width: 56px;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.timeline-copy {
+  flex: 1;
+}
+
+.timeline-copy strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-copy p {
+  margin: 0;
+}
+
+.timeline-cost {
+  font-weight: 700;
+}
+
+.calendar-grid {
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+.calendar-block {
+  align-items: center;
+  padding: 0.65rem 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+.calendar-block span {
+  min-width: 52px;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.calendar-block strong,
+.calendar-block small {
+  display: block;
+}
+
+.budget-summary-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 1rem;
+}
+
+.budget-summary-card {
+  padding: 1rem;
+}
+
+.budget-summary-card strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1.5rem;
+}
+
+.budget-summary-card.emphasis {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  color: white;
+}
+
+.budget-summary-card.emphasis span,
+.budget-summary-card.emphasis small {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.budget-pie-card,
+.daily-budget-card {
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.budget-pie-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.budget-pie {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 0 auto;
+  box-shadow: inset 0 0 0 18px rgba(255, 255, 255, 0.85);
+}
+
+.budget-legend {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.budget-legend-row {
+  align-items: center;
+}
+
+.budget-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.daily-budget-row {
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.daily-budget-row.over {
+  background: #fff7ed;
+}
+
+.daily-budget-graph {
+  flex: 1;
+}
+
+.daily-budget-track {
+  position: relative;
+  overflow: hidden;
+  height: 16px;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.daily-budget-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.daily-budget-fill.target {
+  background: rgba(14, 165, 233, 0.4);
+}
+
+.daily-budget-fill.actual {
+  background: rgba(15, 118, 110, 0.85);
+}
+
+.daily-budget-row.over .daily-budget-fill.actual {
+  background: rgba(234, 88, 12, 0.88);
+}
+
+.daily-budget-status {
+  min-width: 110px;
+  text-align: right;
+  font-weight: 700;
+}
+
+.notes-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) 1fr;
+  gap: 1.5rem;
+}
+
+.notes-editor textarea {
+  margin-bottom: 0.75rem;
+  resize: vertical;
+}
+
+.notes-list,
+.notes-empty {
+  margin-top: 1rem;
+}
+
+.notes-empty {
+  padding: 1rem;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  background: white;
+}
+
+.note-card {
+  padding: 1rem;
+}
+
+.note-content {
+  white-space: pre-wrap;
+  margin: 0.9rem 0;
+}
+
+.note-actions {
+  align-items: center;
+}
+
+.error {
+  color: #b91c1c;
+  padding: 0.85rem 1rem;
+  background: #fee2e2;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .planner-grid,
+  .planner-grid.secondary,
+  .notes-layout,
+  .budget-pie-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    margin: 0;
+    border-radius: 0;
+    padding: 1.25rem;
+  }
+
+  .header,
+  .header-actions,
+  .trip-detail-hero,
+  .section-heading,
+  .section-heading.compact,
+  .city-card-top,
+  .activity-card-header,
+  .activity-add-row,
+  .daily-budget-row,
+  .note-card-header,
+  .note-actions,
+  .notes-form-grid,
+  .itinerary-city-header,
+  .itinerary-day-top,
+  .timeline-block,
+  .calendar-day-header,
+  .calendar-block,
+  .selected-city-chip,
+  .selected-activity-card {
+    flex-direction: column;
+  }
+
+  .city-search-controls,
+  .activity-filters,
+  .budget-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-activity-meta {
+    align-items: stretch;
+    min-width: 0;
+  }
+
+  .timeline-time,
+  .calendar-block span,
+  .daily-budget-status {
+    min-width: 0;
+  }
+
+  .daily-budget-status {
+    text-align: left;
+  }
+
+  .trip-card button,
+  .trip-detail-hero button,
+  .activity-add-row button,
+  .secondary-btn,
+  .danger-btn,
+  .logout-btn,
+  .back-btn,
+  .city-card-top button {
+    width: 100%;
+  }
+}
